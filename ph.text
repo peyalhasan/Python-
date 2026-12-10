@@ -1,0 +1,9 @@
+
+Why This Happens
+
+• Module Shadowing. When you run import shutil, Python checks your current folder (d:\Python\) before checking its built-in standard library.
+• Circular Import. Because your script is named shutil.py, it imports itself instead of Python's built-in shutil module, which causes the AttributeError.
+
+How to Fix It
+
+1. Rename the script. Change d:\Python\shutil.py to a different name like file_copy.py or test_shutil.py.
