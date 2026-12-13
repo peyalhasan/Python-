@@ -1,0 +1,9 @@
+### Dynamic typing
+
+Python determines a value’s type while the program runs.
+A variable can be reassigned to a value of a different type:
+Pyeal 
+hasan
+name 
+Pyeal 
+Hasan 
