@@ -1,4 +1,4 @@
-from reuseable import gross_salary, Tax, user_info
+from reuseable import gross_salary, Tax, user_info 
 
 
 employes = []
@@ -20,6 +20,7 @@ while True:
             
             if(x == 'Basic_Salary'):
                 salary = em[x]
+                
                 if(em[x] > 0):
 
                     Name = 'Name'
